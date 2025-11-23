@@ -1,0 +1,56 @@
+/* ==================================== */
+/* 1. RESET Y ESTILOS GLOBALES */
+/* ==================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==================================== */
+/* 2. ENCABEZADO Y PIE DE PÁGINA */
+/* ==================================== */
+header {
+    background: #3c8dbc; /* Azul profesional */
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    margin-top: auto; /* Empuja el footer hacia abajo */
+    border-top: 1px solid #ddd;
+    font-size: 0.8em;
+    color: #666;
+}
+
+/* ==================================== */
+/* 3. CONTENEDOR PRINCIPAL DEL CALENDARIO */
+/* ==================================== */
+#calendar-container {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+#calendar-container h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #3c8dbc;
+}

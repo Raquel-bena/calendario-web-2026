@@ -1,0 +1,12 @@
+# Archivos de VS Code
+.vscode/
+
+# Dependencias de Node.js (si usas npm o yarn)
+node_modules/
+/package-lock.json
+
+# Archivos de logs
+*.log
+
+# Archivos de macOS
+.DS_Store
